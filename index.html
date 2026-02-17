@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Petition Template Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Community Petition Generator</h1>
+<p class="subtitle">
+Create a structured advocacy letter in minutes
+</p>
+
+<div class="card">
+
+<label>Petition Title</label>
+<input id="title" placeholder="Improve Waste Collection in Ward 4">
+
+<label>Authority / Office Addressed</label>
+<input id="authority" placeholder="Municipal Council of …">
+
+<label>Community / Organization Name</label>
+<input id="community" placeholder="Residents of …">
+
+<label>Main Problem</label>
+<textarea id="problem" rows="3"
+placeholder="Describe the issue clearly"></textarea>
+
+<label>Requested Action</label>
+<textarea id="request" rows="3"
+placeholder="What exactly should be done"></textarea>
+
+<label>Supporting Reasons</label>
+<textarea id="reasons" rows="3"
+placeholder="Why this action matters"></textarea>
+
+<label>Contact Person Name</label>
+<input id="contactName" placeholder="Full name">
+
+<label>Contact Email or Phone</label>
+<input id="contactInfo" placeholder="Email or phone">
+
+<button onclick="generatePetition()">Generate Petition</button>
+
+</div>
+
+<div id="outputSection" class="card hidden">
+<h2>Generated Petition</h2>
+<pre id="output"></pre>
+<button onclick="copyText()">Copy Text</button>
+<button onclick="downloadText()">Download .txt</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
